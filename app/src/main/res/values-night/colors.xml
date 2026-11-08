@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_background">#FF101418</color>
+    <color name="widget_ink">#FFE2E2E6</color>
+    <color name="widget_chip">#FF40484F</color>
+    <color name="widget_chip_ink">#FFD1E4FF</color>
+    <color name="widget_stop">#FFFFB4AB</color>
+    <color name="widget_stop_ink">#FF690005</color>
+</resources>
