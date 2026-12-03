@@ -6,75 +6,75 @@
     <string name="widget_label">Hush</string>
 
     <string name="main_title">Hush</string>
-    <string name="main_subtitle">Тишина на время</string>
+    <string name="main_subtitle">Quiet for a while</string>
 
-    <string name="duration_5">5 мин</string>
-    <string name="duration_15">15 мин</string>
-    <string name="duration_30">30 мин</string>
-    <string name="duration_60">1 час</string>
+    <string name="duration_5">5 min</string>
+    <string name="duration_15">15 min</string>
+    <string name="duration_30">30 min</string>
+    <string name="duration_60">1 hour</string>
 
-    <string name="session_active">Hush активен</string>
-    <string name="session_remaining">Осталось %1$s</string>
-    <string name="stop_now">Снять сейчас</string>
-    <string name="session_stopped">Настройки восстановлены</string>
-    <string name="session_started">Hush на %1$s</string>
+    <string name="session_active">Hush is active</string>
+    <string name="session_remaining">%1$s left</string>
+    <string name="stop_now">Stop now</string>
+    <string name="session_stopped">Settings restored</string>
+    <string name="session_started">Hush for %1$s</string>
 
-    <string name="notification_channel_name">Активная сессия</string>
-    <string name="notification_channel_desc">Таймер Hushа и кнопка снятия</string>
-    <string name="notification_title">Hush активен</string>
-    <string name="notification_text">Осталось %1$s</string>
-    <string name="notification_action_stop">Снять</string>
+    <string name="notification_channel_name">Active session</string>
+    <string name="notification_channel_desc">Hush countdown and the stop action</string>
+    <string name="notification_title">Hush is active</string>
+    <string name="notification_text">%1$s left</string>
+    <string name="notification_action_stop">Stop</string>
 
-    <string name="permission_title">Нужен доступ к «Не беспокоить»</string>
-    <string name="permission_explanation">Чтобы глушить уведомления и звонки, приложению нужен доступ к режиму «Не беспокоить». Без него будет работать только беззвучный режим.</string>
-    <string name="permission_grant">Открыть настройки</string>
-    <string name="permission_granted">Доступ выдан</string>
-    <string name="permission_not_granted">Доступ не выдан</string>
-    <string name="permission_notifications">Разрешить уведомления</string>
+    <string name="permission_title">Do Not Disturb access is required</string>
+    <string name="permission_explanation">To silence calls and notifications the app needs access to Do Not Disturb. Without it only the silent ringer mode will work.</string>
+    <string name="permission_grant">Open settings</string>
+    <string name="permission_granted">Access granted</string>
+    <string name="permission_not_granted">Access not granted</string>
+    <string name="permission_notifications">Allow notifications</string>
 
-    <string name="settings_title">Настройки</string>
-    <string name="settings_default_duration">Длительность по умолчанию</string>
-    <string name="settings_mute_alarms">Глушить будильники</string>
-    <string name="settings_mute_media">Глушить медиа</string>
-    <string name="settings_restore_sound">Звук при снятии</string>
-    <string name="settings_history">История</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_default_duration">Default duration</string>
+    <string name="settings_mute_alarms">Silence alarms</string>
+    <string name="settings_mute_media">Silence media</string>
+    <string name="settings_restore_sound">Sound when stopping</string>
+    <string name="settings_history">History</string>
 
-    <string name="history_title">История</string>
-    <string name="history_empty">Пока пусто</string>
-    <string name="history_completed">Завершено</string>
-    <string name="history_cancelled">Снято вручную</string>
-    <string name="history_boot_restored">Восстановлено после перезагрузки</string>
+    <string name="history_title">History</string>
+    <string name="history_empty">Nothing here yet</string>
+    <string name="history_completed">Completed</string>
+    <string name="history_cancelled">Stopped manually</string>
+    <string name="history_boot_restored">Restored after reboot</string>
 
-    <string name="widget_start">Тихо</string>
-    <string name="widget_active">Активен</string>
-    <string name="widget_idle">Hush выключен</string>
-    <string name="widget_active_until">Активен до %1$s</string>
-    <string name="widget_stop">Снять</string>
+    <string name="widget_start">Quiet</string>
+    <string name="widget_active">Active</string>
+    <string name="widget_idle">Hush is off</string>
+    <string name="widget_active_until">Active until %1$s</string>
+    <string name="widget_stop">Stop</string>
 
-    <string name="tile_active">Hush активен</string>
-    <string name="tile_inactive">Тихо</string>
+    <string name="tile_active">Hush is active</string>
+    <string name="tile_inactive">Quiet</string>
 
-    <string name="permissions_screen_title">Доступы</string>
-    <string name="permissions_notifications_title">Уведомление-таймер</string>
-    <string name="permissions_notifications_explanation">Показывает оставшееся время и кнопку снятия. Без него Hush всё равно работает, но таймер не виден.</string>
-    <string name="permissions_notifications_grant">Разрешить уведомления</string>
-    <string name="permissions_notifications_granted">Разрешение выдано</string>
-    <string name="permissions_notifications_denied">Разрешение не выдано</string>
-    <string name="permissions_exact_alarm_title">Точный таймер</string>
-    <string name="permissions_exact_alarm_explanation">Нужен, чтобы Hush снимался ровно через выбранное время, а не с задержкой.</string>
-    <string name="permissions_exact_alarm_grant">Разрешить точные будильники</string>
-    <string name="permissions_exact_alarm_granted">Разрешение выдано</string>
-    <string name="permissions_exact_alarm_denied">Разрешение не выдано</string>
-    <string name="permissions_policy_fallback">Без этого доступа Hush переводит телефон в беззвучный режим вместо полного «Не беспокоить».</string>
-    <string name="permissions_policy_unsupported">Если система пишет «Функция недоступна на этом устройстве», прошивка не поддерживает доступ к DND (так бывает на MIUI). Это не ошибка приложения: Hush продолжит работать в беззвучном режиме.</string>
-    <string name="permissions_hide_hint">Больше не напоминать</string>
+    <string name="permissions_screen_title">Permissions</string>
+    <string name="permissions_notifications_title">Countdown notification</string>
+    <string name="permissions_notifications_explanation">Shows the remaining time and the stop action. Hush still works without it, but the timer stays invisible.</string>
+    <string name="permissions_notifications_grant">Allow notifications</string>
+    <string name="permissions_notifications_granted">Permission granted</string>
+    <string name="permissions_notifications_denied">Permission not granted</string>
+    <string name="permissions_exact_alarm_title">Exact timer</string>
+    <string name="permissions_exact_alarm_explanation">Needed so Hush ends exactly on time instead of with a delay.</string>
+    <string name="permissions_exact_alarm_grant">Allow exact alarms</string>
+    <string name="permissions_exact_alarm_granted">Permission granted</string>
+    <string name="permissions_exact_alarm_denied">Permission not granted</string>
+    <string name="permissions_policy_fallback">Without this access Hush switches the phone to silent mode instead of full Do Not Disturb.</string>
+    <string name="permissions_policy_unsupported">If the system says this feature is not available on the device, the firmware does not support DND access (common on MIUI). This is not an app error: Hush keeps working in silent mode.</string>
+    <string name="permissions_hide_hint">Don\'t remind me</string>
 
-    <string name="history_planned">%1$d мин</string>
-    <string name="history_clear">Очистить</string>
-    <string name="history_clear_title">Очистить историю?</string>
-    <string name="history_clear_message">Все записи будут удалены безвозвратно.</string>
-    <string name="history_cancel">Отмена</string>
+    <string name="history_planned">%1$d min</string>
+    <string name="history_clear">Clear</string>
+    <string name="history_clear_title">Clear history?</string>
+    <string name="history_clear_message">All records will be deleted permanently.</string>
+    <string name="history_cancel">Cancel</string>
 
-    <string name="error_no_policy_access">Нет доступа к «Не беспокоить» — включён беззвучный режим</string>
-    <string name="error_already_active">Сессия уже активна</string>
+    <string name="error_no_policy_access">No Do Not Disturb access — silent mode is used instead</string>
+    <string name="error_already_active">A session is already active</string>
 </resources>

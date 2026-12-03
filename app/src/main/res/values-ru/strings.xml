@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Хаш</string>
+
+    <string name="tile_label">Хаш</string>
+    <string name="widget_label">Хаш</string>
+
+    <string name="main_title">Хаш</string>
+    <string name="main_subtitle">Тишина на время</string>
+
+    <string name="duration_5">5 мин</string>
+    <string name="duration_15">15 мин</string>
+    <string name="duration_30">30 мин</string>
+    <string name="duration_60">1 час</string>
+
+    <string name="session_active">Хаш активен</string>
+    <string name="session_remaining">Осталось %1$s</string>
+    <string name="stop_now">Снять сейчас</string>
+    <string name="session_stopped">Настройки восстановлены</string>
+    <string name="session_started">Хаш на %1$s</string>
+
+    <string name="notification_channel_name">Активная сессия</string>
+    <string name="notification_channel_desc">Таймер Хаш и кнопка снятия</string>
+    <string name="notification_title">Хаш активен</string>
+    <string name="notification_text">Осталось %1$s</string>
+    <string name="notification_action_stop">Снять</string>
+
+    <string name="permission_title">Нужен доступ к «Не беспокоить»</string>
+    <string name="permission_explanation">Чтобы глушить уведомления и звонки, приложению нужен доступ к режиму «Не беспокоить». Без него будет работать только беззвучный режим.</string>
+    <string name="permission_grant">Открыть настройки</string>
+    <string name="permission_granted">Доступ выдан</string>
+    <string name="permission_not_granted">Доступ не выдан</string>
+    <string name="permission_notifications">Разрешить уведомления</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="settings_default_duration">Длительность по умолчанию</string>
+    <string name="settings_mute_alarms">Глушить будильники</string>
+    <string name="settings_mute_media">Глушить медиа</string>
+    <string name="settings_restore_sound">Звук при снятии</string>
+    <string name="settings_history">История</string>
+
+    <string name="history_title">История</string>
+    <string name="history_empty">Пока пусто</string>
+    <string name="history_completed">Завершено</string>
+    <string name="history_cancelled">Снято вручную</string>
+    <string name="history_boot_restored">Восстановлено после перезагрузки</string>
+
+    <string name="widget_start">Тихо</string>
+    <string name="widget_active">Активен</string>
+    <string name="widget_idle">Хаш выключен</string>
+    <string name="widget_active_until">Активен до %1$s</string>
+    <string name="widget_stop">Снять</string>
+
+    <string name="tile_active">Хаш активен</string>
+    <string name="tile_inactive">Тихо</string>
+
+    <string name="permissions_screen_title">Доступы</string>
+    <string name="permissions_notifications_title">Уведомление-таймер</string>
+    <string name="permissions_notifications_explanation">Показывает оставшееся время и кнопку снятия. Без него Хаш всё равно работает, но таймер не виден.</string>
+    <string name="permissions_notifications_grant">Разрешить уведомления</string>
+    <string name="permissions_notifications_granted">Разрешение выдано</string>
+    <string name="permissions_notifications_denied">Разрешение не выдано</string>
+    <string name="permissions_exact_alarm_title">Точный таймер</string>
+    <string name="permissions_exact_alarm_explanation">Нужен, чтобы Хаш снимался ровно через выбранное время, а не с задержкой.</string>
+    <string name="permissions_exact_alarm_grant">Разрешить точные будильники</string>
+    <string name="permissions_exact_alarm_granted">Разрешение выдано</string>
+    <string name="permissions_exact_alarm_denied">Разрешение не выдано</string>
+    <string name="permissions_policy_fallback">Без этого доступа Хаш переводит телефон в беззвучный режим вместо полного «Не беспокоить».</string>
+    <string name="permissions_policy_unsupported">Если система пишет «Функция недоступна на этом устройстве», прошивка не поддерживает доступ к DND (так бывает на MIUI). Это не ошибка приложения: Хаш продолжит работать в беззвучном режиме.</string>
+    <string name="permissions_hide_hint">Больше не напоминать</string>
+
+    <string name="history_planned">%1$d мин</string>
+    <string name="history_clear">Очистить</string>
+    <string name="history_clear_title">Очистить историю?</string>
+    <string name="history_clear_message">Все записи будут удалены безвозвратно.</string>
+    <string name="history_cancel">Отмена</string>
+
+    <string name="error_no_policy_access">Нет доступа к «Не беспокоить» — включён беззвучный режим</string>
+    <string name="error_already_active">Сессия уже активна</string>
+</resources>

@@ -5,6 +5,13 @@ plugins {
     alias(libs.plugins.ksp)
 }
 
+// Release builds in CI get a unique, increasing version code:
+// VERSION_CODE_OFFSET (repository variable) + BUILD_NUMBER (GitHub run number).
+// Local builds without these variables keep versionCode 1.
+val keystorePath: String? = System.getenv("KEYSTORE_PATH")
+val versionCodeOffset = System.getenv("VERSION_CODE_OFFSET")?.toIntOrNull() ?: 0
+val buildNumber = System.getenv("BUILD_NUMBER")?.toIntOrNull() ?: 0
+
 android {
     namespace = "com.flumine.hush"
     compileSdk = 35
@@ -13,12 +20,23 @@ android {
         applicationId = "com.flumine.hush"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
+        versionCode = if (buildNumber > 0) versionCodeOffset + buildNumber else 1
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
             useSupportLibrary = true
+        }
+    }
+
+    signingConfigs {
+        create("release") {
+            if (keystorePath != null) {
+                storeFile = file(keystorePath)
+                storePassword = System.getenv("STORE_PASSWORD")
+                keyAlias = System.getenv("KEY_ALIAS")
+                keyPassword = System.getenv("KEY_PASSWORD")
+            }
         }
     }
 
@@ -29,6 +47,11 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
+            // CI provides the keystore through KEYSTORE_PATH. Without it the
+            // release bundle stays unsigned so local release builds still work.
+            if (keystorePath != null) {
+                signingConfig = signingConfigs.getByName("release")
+            }
         }
     }
 
