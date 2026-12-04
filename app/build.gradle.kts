@@ -14,12 +14,12 @@ val buildNumber = System.getenv("BUILD_NUMBER")?.toIntOrNull() ?: 0
 
 android {
     namespace = "com.flumine.hush"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.flumine.hush"
         minSdk = 26
-        targetSdk = 35
+        targetSdk = 36
         versionCode = if (buildNumber > 0) versionCodeOffset + buildNumber else 1
         versionName = "1.0"
 

@@ -29,3 +29,10 @@ Thumbs.db
 # Logs
 debug.log
 *.log
+
+# Release artifacts
+release-aab/
+
+# Service account keys
+*-service-account*.json
+*-[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f].json
